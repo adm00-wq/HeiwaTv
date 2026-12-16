@@ -1,0 +1,23 @@
+name: Construire HeiwaTV
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v4
+
+      - name: Préparer Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Vérifier le projet
+        run: |
+          echo "Projet HeiwaTV récupéré"
+          ls -la
