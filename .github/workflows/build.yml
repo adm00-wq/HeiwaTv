@@ -1,6 +1,6 @@
 name: Construire HeiwaTV
 
-on:
+"on":
   workflow_dispatch:
 
 jobs:
